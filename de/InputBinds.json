@@ -1,0 +1,14 @@
+{
+	"Identifier": "de",
+	"DisplayName": "Deutsch",
+	"Texts": {
+		"KB_ADDONS": "Addons",
+		"KB_CHANGELOG": "Änderungsprotokoll",
+		"KB_DEBUG": "Debug-Fenster",
+		"KB_LOG": "Log",
+		"KB_MENU": "Nexus Menü",
+		"KB_MUMBLEOVERLAY": "Mumble-Daten-Overlay",
+		"KB_OPTIONS": "Optionen",
+		"KB_TOGGLEHIDEUI": "UI-Sichtbarkeit umschalten"
+	}
+}

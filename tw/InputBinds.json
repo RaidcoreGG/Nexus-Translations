@@ -1,0 +1,14 @@
+{
+	"Identifier": "tw",
+	"DisplayName": "繁體中文(Traditional Chinese)",
+	"Texts": {
+		"KB_ADDONS": "外掛",
+		"KB_CHANGELOG": "更新日誌",
+		"KB_DEBUG": "除錯視窗",
+		"KB_LOG": "日誌",
+		"KB_MENU": "Nexus選單",
+		"KB_MUMBLEOVERLAY": "Mumble Data Overlay",
+		"KB_OPTIONS": "選項",
+		"KB_TOGGLEHIDEUI": "設定視窗"
+	}
+}

@@ -1,0 +1,14 @@
+{
+	"Identifier": "ru",
+	"DisplayName": "Русский",
+	"Texts": {
+		"KB_ADDONS": "Дополнения",
+		"KB_CHANGELOG": "Список изменений",
+		"KB_DEBUG": "Окно дебага",
+		"KB_LOG": "Лог",
+		"KB_MENU": "Меню Nexus",
+		"KB_MUMBLEOVERLAY": "Оверлей данных Mumble",
+		"KB_OPTIONS": "Опции",
+		"KB_TOGGLEHIDEUI": "Изменить видимость интерфейса"
+	}
+}

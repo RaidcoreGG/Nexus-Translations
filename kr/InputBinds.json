@@ -1,0 +1,14 @@
+{
+	"Identifier": "kr",
+	"DisplayName": "한국어",
+	"Texts": {
+		"KB_ADDONS": "애드온",
+		"KB_CHANGELOG": "변경 내역",
+		"KB_DEBUG": "디버그 창",
+		"KB_LOG": "로그",
+		"KB_MENU": "Nexus 메뉴",
+		"KB_MUMBLEOVERLAY": "Mumble 데이터 오버레이",
+		"KB_OPTIONS": "옵션",
+		"KB_TOGGLEHIDEUI": "UI 표시 전환"
+	}
+}

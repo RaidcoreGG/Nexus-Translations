@@ -1,0 +1,14 @@
+{
+	"Identifier": "pl",
+	"DisplayName": "Polski",
+	"Texts": {
+		"KB_ADDONS": "Wtyczki",
+		"KB_CHANGELOG": "Lista zmian",
+		"KB_DEBUG": "Diagnostyka",
+		"KB_LOG": "Logi",
+		"KB_MENU": "Menu Nexusa",
+		"KB_MUMBLEOVERLAY": "Nakładka danych Mumble",
+		"KB_OPTIONS": "Opcje",
+		"KB_TOGGLEHIDEUI": "Pokaż/Schowaj interfejs"
+	}
+}

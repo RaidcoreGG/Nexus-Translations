@@ -1,0 +1,14 @@
+{
+	"Identifier": "cz",
+	"DisplayName": "Čeština",
+	"Texts": {
+		"KB_ADDONS": "Addony",
+		"KB_CHANGELOG": "Seznam změn",
+		"KB_DEBUG": "Okno ladění",
+		"KB_LOG": "Záznam",
+		"KB_MENU": "Nexus Menu",
+		"KB_MUMBLEOVERLAY": "Mumble Data",
+		"KB_OPTIONS": "Nastavení",
+		"KB_TOGGLEHIDEUI": "Přepnout viditelnost rozhraní"
+	}
+}

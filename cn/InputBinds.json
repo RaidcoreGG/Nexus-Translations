@@ -1,0 +1,14 @@
+{
+	"Identifier": "cn",
+	"DisplayName": "Chinese",
+	"Texts": {
+		"KB_ADDONS": "插件",
+		"KB_CHANGELOG": "更新日志",
+		"KB_DEBUG": "调试窗口",
+		"KB_LOG": "日志",
+		"KB_MENU": "Nexus菜单",
+		"KB_MUMBLEOVERLAY": "Mumble Data Overlay",
+		"KB_OPTIONS": "选项",
+		"KB_TOGGLEHIDEUI": "设置窗口"
+	}
+}

@@ -1,0 +1,14 @@
+{
+	"Identifier": "it",
+	"DisplayName": "Italiano",
+	"Texts": {
+		"KB_ADDONS": "Addon",
+		"KB_CHANGELOG": "Registro modifiche",
+		"KB_DEBUG": "Finestra di debug",
+		"KB_LOG": "Registro attività",
+		"KB_MENU": "Nexus Menu",
+		"KB_MUMBLEOVERLAY": "Mumble Data Overlay",
+		"KB_OPTIONS": "Impostazioni",
+		"KB_TOGGLEHIDEUI": "Mostra/Nascondi l'interfaccia utente (UI)"
+	}
+}

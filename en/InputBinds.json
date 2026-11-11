@@ -1,0 +1,14 @@
+{
+	"Identifier": "en",
+	"DisplayName": "English",
+	"Texts": {
+		"KB_ADDONS": "Addons",
+		"KB_CHANGELOG": "Changelog",
+		"KB_DEBUG": "Debug Window",
+		"KB_LOG": "Log",
+		"KB_MENU": "Nexus Menu",
+		"KB_MUMBLEOVERLAY": "Mumble Data Overlay",
+		"KB_OPTIONS": "Options",
+		"KB_TOGGLEHIDEUI": "Toggle UI Visibility"
+	}
+}

@@ -1,0 +1,14 @@
+{
+	"Identifier": "es",
+	"DisplayName": "Español",
+	"Texts": {
+		"KB_ADDONS": "Addons",
+		"KB_CHANGELOG": "Notas del parche",
+		"KB_DEBUG": "Ventana de depuración",
+		"KB_LOG": "Registro",
+		"KB_MENU": "Menú Nexus",
+		"KB_MUMBLEOVERLAY": "Superposición de datos de Mumble",
+		"KB_OPTIONS": "Opciones",
+		"KB_TOGGLEHIDEUI": "Alternar visibilidad de la IU"
+	}
+}

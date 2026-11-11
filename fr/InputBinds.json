@@ -1,0 +1,14 @@
+{
+	"Identifier": "fr",
+	"DisplayName": "Français",
+	"Texts": {
+		"KB_ADDONS": "Extensions",
+		"KB_CHANGELOG": "Journal des modifications",
+		"KB_DEBUG": "Fenêtre de débogage",
+		"KB_LOG": "Journal",
+		"KB_MENU": "Menu Nexus",
+		"KB_MUMBLEOVERLAY": "Superposition des données Mumble",
+		"KB_OPTIONS": "Options",
+		"KB_TOGGLEHIDEUI": "Basculer la visibilité de l'interface"
+	}
+}
