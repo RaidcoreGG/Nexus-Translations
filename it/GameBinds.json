@@ -25,7 +25,6 @@
 		"((MoveAutoRun))": "Autorun",
 		"((MoveWalk))": "Walk",
 		"((MoveJump))": "Jump",
-		"((MoveSwimUp))": "Swim Up",
 		"((MoveSwimDown))": "Swim Down",
 		"((MoveAboutFace))": "About Face",
 		"((SkillWeaponSwap))": "Swap Weapons",
@@ -191,6 +190,7 @@
 		"((GearLoadout6))": "Equipment Template 6",
 		"((GearLoadout7))": "Equipment Template 7",
 		"((GearLoadout8))": "Equipment Template 8",
-		"((GearLoadout9))": "Equipment Template 9"
+		"((GearLoadout9))": "Equipment Template 9",
+		"((MoveSwimUp))": "Swim Up"
 	}
 }

@@ -2,7 +2,6 @@
 	"Identifier": "kr",
 	"DisplayName": "한국어",
 	"Texts": {
-		"((MoveSwimUp))": "위로 수영",
 		"((Movement))": "이동",
 		"((Skills))": "스킬",
 		"((Targeting))": "대상 지정",
@@ -191,6 +190,7 @@
 		"((GearLoadout6))": "장비 템플릿 6",
 		"((GearLoadout7))": "장비 템플릿 7",
 		"((GearLoadout8))": "장비 템플릿 8",
-		"((GearLoadout9))": "장비 템플릿 9"
+		"((GearLoadout9))": "장비 템플릿 9",
+		"((MoveSwimUp))": "위로 수영"
 	}
 }
