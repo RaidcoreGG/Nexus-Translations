@@ -84,6 +84,12 @@
 			"DuplicateHint": "Another installed file has the same signature, so this one cannot be loaded. Remove one of the files."
 		},
 		"Library": {
+			"Categories": "Categories",
+			"ToggleAll": "Toggle all",
+			"Classification": "Classification",
+			"FilterAny": "Any",
+			"FilterHide": "Hide",
+			"FilterOnly": "Only",
 			"Installing": "Installing...",
 			"Install": "Install",
 			"AlreadyInstalled": "Already installed.",
@@ -145,6 +151,22 @@
 		},
 		"Options": {
 			"Language": "Language",
+			"QaPreview": "Preview",
+			"QaPreviewHint": "Click a shortcut to hide or show it.",
+			"NexusColors": {
+				"Title": "Nexus Colors",
+				"Hint": "Colors Nexus uses beyond the ImGui style. Changes are saved right away.",
+				"ToggleOn": "Switch on",
+				"ToggleOff": "Switch off",
+				"ToggleKnob": "Switch knob",
+				"AddonLoaded": "Addon loaded",
+				"AddonNotLoaded": "Addon not loaded",
+				"AddonDisabled": "Addon disabled until update",
+				"Reset": "Reset to default"
+			},
+			"Appearance": "Appearance",
+			"BackgroundBlur": "Background blur",
+			"BackgroundBlurHint": "Blurs the game behind the Nexus window. Lower the alpha of WindowBg under Colors to see more of it.",
 			"UiUx": "UI/UX",
 			"CloseMenuAfterSelect": "Close Menu after selecting item",
 			"CloseOnEscape": "Close windows with Escape",
@@ -183,6 +205,7 @@
 			"StyleSavePresetTitle": "Save style preset",
 			"StyleImportPresetTitle": "Import style preset",
 			"StyleEditor": {
+				"Title": "Style Editor",
 				"Presets": "Presets",
 				"ArcDpsDefault": "ArcDPS Default",
 				"ArcDpsCurrent": "ArcDPS Current (Import from arcdps.ini)",
@@ -232,6 +255,9 @@
 		},
 		"Binds": {
 			"Keybinds": "Keybinds",
+			"Primary": "Primary",
+			"Secondary": "Secondary",
+			"PassThroughColumn": "Pass through",
 			"NotInUse": "Keybind not in use.",
 			"SetKeybind": "Set Keybind: ",
 			"WillOverwrite": "You will overwrite ",
