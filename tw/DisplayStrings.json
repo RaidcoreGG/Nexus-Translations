@@ -193,7 +193,6 @@
 			"Unbind": "解綁",
 			"Inactive": "未啟用",
 			"GameKeybinds": "遊戲按鍵繫結",
-			"PassThrough": "允許按鍵訊號傳遞至遊戲",
 			"GameBindsInfo": "資訊：",
 			"GameBindsUsage": "這些快捷鍵由外掛用於模擬按鍵，以執行巨集或類似操作。",
 			"GameBindsMatch": "此處設定的快捷鍵應與遊戲內使用的一致。",

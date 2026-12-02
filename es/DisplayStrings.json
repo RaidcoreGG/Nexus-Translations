@@ -193,7 +193,6 @@
 			"Unbind": "Desvincular",
 			"Inactive": "Inactivo",
 			"GameKeybinds": "Combinaciones de teclas del juego",
-			"PassThrough": "Permitir que las teclas pasen al juego.",
 			"GameBindsInfo": "Información:",
 			"GameBindsUsage": "Los addons usan estas combinaciones para simular pulsaciones de teclas por ti, para ejecutar macros o similares.",
 			"GameBindsMatch": "Las combinaciones que establezcas aquí deben coincidir con las que usas en el juego.",

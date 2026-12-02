@@ -193,7 +193,6 @@
 			"Unbind": "解绑",
 			"Inactive": "未激活",
 			"GameKeybinds": "游戏按键绑定",
-			"PassThrough": "允许按键信号传递至游戏",
 			"GameBindsInfo": "信息：",
 			"GameBindsUsage": "这些快捷键由插件用于模拟按键，以执行宏或类似操作。",
 			"GameBindsMatch": "此处设置的快捷键应与游戏内使用的一致。",

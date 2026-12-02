@@ -193,7 +193,6 @@
 			"Unbind": "Dissocier",
 			"Inactive": "Inactif",
 			"GameKeybinds": "Options de contrôle",
-			"PassThrough": "Permettre aux entrées d'outrepasser le jeu.",
 			"GameBindsInfo": "Info :",
 			"GameBindsUsage": "Ces raccourcis sont utilisés par les extensions pour simuler des appuis de touches à votre place, par exemple pour des macros.",
 			"GameBindsMatch": "Les raccourcis définis ici doivent correspondre à ceux que vous utilisez en jeu.",

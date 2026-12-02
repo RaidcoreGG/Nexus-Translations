@@ -193,7 +193,6 @@
 			"Unbind": "Wyczyść",
 			"Inactive": "Nieaktywne",
 			"GameKeybinds": "Skróty klawiszowe gry",
-			"PassThrough": "Przekazuj klawisze do gry.",
 			"GameBindsInfo": "Informacja:",
 			"GameBindsUsage": "Tych skrótów używają wtyczki do symulowania naciśnięć klawiszy, np. przy makrach.",
 			"GameBindsMatch": "Ustawione tu skróty powinny odpowiadać tym, których używasz w grze.",

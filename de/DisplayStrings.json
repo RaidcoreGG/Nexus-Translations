@@ -193,7 +193,6 @@
 			"Unbind": "Aufheben",
 			"Inactive": "Inaktiv",
 			"GameKeybinds": "Tastenbelegungen",
-			"PassThrough": "Erlaube Engaben dierekt an das Spiel zu senden (pass through).",
 			"GameBindsInfo": "Info:",
 			"GameBindsUsage": "Diese Tastenkürzel verwenden Addons, um für dich Tastendrücke zu simulieren, etwa für Makros.",
 			"GameBindsMatch": "Die hier festgelegten Tastenkürzel sollten mit denen im Spiel übereinstimmen.",

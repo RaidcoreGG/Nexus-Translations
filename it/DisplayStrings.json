@@ -193,7 +193,6 @@
 			"Unbind": "Rimuovi comandi rapidi",
 			"Inactive": "Inattivo",
 			"GameKeybinds": "Combinazioni di tasti del gioco",
-			"PassThrough": "Consenti ai tasti di passare al gioco.",
 			"GameBindsInfo": "Info:",
 			"GameBindsUsage": "Questi comandi sono usati dagli addon per simulare la pressione dei tasti al posto tuo, ad esempio per eseguire macro.",
 			"GameBindsMatch": "I comandi impostati qui devono corrispondere a quelli che usi nel gioco.",

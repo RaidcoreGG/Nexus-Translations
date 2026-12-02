@@ -193,7 +193,6 @@
 			"Unbind": "Odebrat",
 			"Inactive": "Neaktivní",
 			"GameKeybinds": "Klávesové zkratky hry",
-			"PassThrough": "Povolit předávání kláves do hry.",
 			"GameBindsInfo": "Informace:",
 			"GameBindsUsage": "Tyto zkratky používají addony k simulaci stisků kláves, například pro spouštění maker.",
 			"GameBindsMatch": "Zde nastavené zkratky by měly odpovídat těm, které používáte ve hře.",
