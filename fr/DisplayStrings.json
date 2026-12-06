@@ -27,7 +27,7 @@
 			"DisabledGameUpdateHint": "Réactivez-les manuellement ou attendez qu'elles soient mises à jour."
 		},
 		"Addons": {
-			"IncompatibleApi": "L'extension a demandé une version API incompatible : %d",
+			"IncompatibleApi": "L'extension a demandé une version API incompatible : {0}",
 			"Update": "Mettre à jour",
 			"LockedUpdateRestart": "Cette extension est actuellement verrouillée et nécessite un redémarrage pour que la mise à jour prenne effet.",
 			"EnableAutoUpdates": "Activer les mises à jour automatiques",
@@ -40,9 +40,9 @@
 			"Disable": "Désactiver",
 			"StateNotSaved": "L'état de l'extension ne sera pas sauvegardé. Le jeu a été démarré avec des extensions via des paramètres de démarrage.",
 			"DisableDeferred": "Désactiver*",
-			"DisableDeferredHint": "* La désactivation ne prendra effet qu'au prochain démarrage du jeu.%s",
+			"DisableDeferredHint": "* La désactivation ne prendra effet qu'au prochain démarrage du jeu.",
 			"LoadDeferred": "Charger*",
-			"LoadDeferredHint": "* Charger l'extension au prochain démarrage du jeu.%s",
+			"LoadDeferredHint": "* Charger l'extension au prochain démarrage du jeu.",
 			"Load": "Charger",
 			"Installed": "Installées",
 			"Library": "Bibliothèque",

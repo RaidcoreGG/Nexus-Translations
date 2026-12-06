@@ -27,7 +27,7 @@
 			"DisabledGameUpdateHint": "Ručně je znovu povolte nebo počkejte, až budou aktualizovány."
 		},
 		"Addons": {
-			"IncompatibleApi": "Addon vyžádal nekompatibilní API verzi: %d",
+			"IncompatibleApi": "Addon vyžádal nekompatibilní API verzi: {0}",
 			"Update": "Aktualizovat",
 			"LockedUpdateRestart": "Tento addon je momentálně uzamčen a vyžaduje restartování hry, aby se jeho aktualizace mohla projevit.",
 			"EnableAutoUpdates": "Zapnout automatické aktualizace",
@@ -40,9 +40,9 @@
 			"Disable": "Zakázat",
 			"StateNotSaved": "Stav addonu nebude uložen. Hra byla spuštěna s nevychozími parametry spuštění.",
 			"DisableDeferred": "Zakázat*",
-			"DisableDeferredHint": "* Zakázání se neprojeví do příštího restartu hry.%s",
+			"DisableDeferredHint": "* Zakázání se neprojeví do příštího restartu hry.",
 			"LoadDeferred": "Aktivovat *",
-			"LoadDeferredHint": "* Aktivace addonu se neprojeví do příštího restartu hry.%s",
+			"LoadDeferredHint": "* Aktivace addonu se neprojeví do příštího restartu hry.",
 			"Load": "Aktivovat",
 			"Installed": "Nainstalováno",
 			"Library": "Knihovna",

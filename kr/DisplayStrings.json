@@ -27,7 +27,7 @@
 			"DisabledGameUpdateHint": "수동으로 다시 활성화하거나 애드온 업데이트를 기다리세요."
 		},
 		"Addons": {
-			"IncompatibleApi": "애드온이 호환되지 않는 API 버전을 요청했습니다: %d",
+			"IncompatibleApi": "애드온이 호환되지 않는 API 버전을 요청했습니다: {0}",
 			"Update": "업데이트",
 			"LockedUpdateRestart": "이 애드온은 현재 잠겨 있으며, 업데이트를 적용하려면 재시작이 필요합니다.",
 			"EnableAutoUpdates": "자동 업데이트 활성화",
@@ -40,9 +40,9 @@
 			"Disable": "비활성화",
 			"StateNotSaved": "애드온 상태가 저장되지 않습니다. 시작 매개변수로 애드온을 로드한 상태에서 게임이 시작되었습니다.",
 			"DisableDeferred": "비활성화*",
-			"DisableDeferredHint": "* 다음 게임 시작 전까지 비활성화가 적용되지 않습니다.%s",
+			"DisableDeferredHint": "* 다음 게임 시작 전까지 비활성화가 적용되지 않습니다.",
 			"LoadDeferred": "로드*",
-			"LoadDeferredHint": "* 다음 게임 시작 때 애드온을 로드합니다.%s",
+			"LoadDeferredHint": "* 다음 게임 시작 때 애드온을 로드합니다.",
 			"Load": "로드",
 			"Installed": "설치됨",
 			"Library": "라이브러리",

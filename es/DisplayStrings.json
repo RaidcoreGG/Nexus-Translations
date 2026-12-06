@@ -27,7 +27,7 @@
 			"DisabledGameUpdateHint": "Vuélvelos a habilitar manualmente o espera a que se actualicen"
 		},
 		"Addons": {
-			"IncompatibleApi": "El addon ha solicitado una versión de la API incompatible: %d",
+			"IncompatibleApi": "El addon ha solicitado una versión de la API incompatible: {0}",
 			"Update": "Actualizar",
 			"LockedUpdateRestart": "Este addon está actualmente bloqueado y requiere un reinicio para que la actualización surta efecto",
 			"EnableAutoUpdates": "Reanudar actualizaciones",
@@ -40,9 +40,9 @@
 			"Disable": "Desactivar",
 			"StateNotSaved": "El estado del addon no se guardará. El juego se inició con addons a través de los parámetros de inicio",
 			"DisableDeferred": "Desactivar*",
-			"DisableDeferredHint": "* La desactivación no tendrá efecto hasta el próximo inicio del juego.%s",
+			"DisableDeferredHint": "* La desactivación no tendrá efecto hasta el próximo inicio del juego.",
 			"LoadDeferred": "Cargar*",
-			"LoadDeferredHint": "* Cargar addon en el siguiente inicio del juego.%s",
+			"LoadDeferredHint": "* Cargar addon en el siguiente inicio del juego.",
 			"Load": "Cargar",
 			"Installed": "Instalado",
 			"Library": "Biblioteca",

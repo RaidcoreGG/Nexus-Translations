@@ -27,7 +27,7 @@
 			"DisabledGameUpdateHint": "Włącz je ponownie w menu wtyczek lub poczekaj aż otrzymają aktualizacje."
 		},
 		"Addons": {
-			"IncompatibleApi": "Wtyczka wymaga obecnie nieobsługiwanej wersji API: %d",
+			"IncompatibleApi": "Wtyczka wymaga obecnie nieobsługiwanej wersji API: {0}",
 			"Update": "Aktualizuj",
 			"LockedUpdateRestart": "Ta wtyczka wymaga ponownego uruchomienia gry by ją załadować.",
 			"EnableAutoUpdates": "Włącz automatyczne aktualizacje",
@@ -40,9 +40,9 @@
 			"Disable": "Wyłącz",
 			"StateNotSaved": "Wtyczki załadowano poprzez argumenty programu. Ich stan nie zostanie zapamiętany.",
 			"DisableDeferred": "Wyłącz*",
-			"DisableDeferredHint": "* Ta wtyczka wymaga ponownego uruchomienia gry by ją wyłączyć.%s",
+			"DisableDeferredHint": "* Ta wtyczka wymaga ponownego uruchomienia gry by ją wyłączyć.",
 			"LoadDeferred": "Załaduj*",
-			"LoadDeferredHint": "* Uruchom ponownie grę by załadować tę wtyczkę.%s",
+			"LoadDeferredHint": "* Uruchom ponownie grę by załadować tę wtyczkę.",
 			"Load": "Załaduj",
 			"Installed": "Zainstalowane",
 			"Library": "Biblioteka",

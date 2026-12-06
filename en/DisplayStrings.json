@@ -28,7 +28,7 @@
 			"DisabledGameUpdateHint": "Manually re-enable them or wait for them to update."
 		},
 		"Addons": {
-			"IncompatibleApi": "Addon requested incompatible API Version: %d",
+			"IncompatibleApi": "Addon requested incompatible API Version: {0}",
 			"Update": "Update",
 			"LockedUpdateRestart": "This addon is currently locked and requires a restart for the update to take effect.",
 			"EnableAutoUpdates": "Enable Auto-Updates",
@@ -41,9 +41,9 @@
 			"Disable": "Disable",
 			"StateNotSaved": "Addon state won't be saved. Game was started with addons via start parameters.",
 			"DisableDeferred": "Disable*",
-			"DisableDeferredHint": "* Disabling won't take effect until next game start.%s",
+			"DisableDeferredHint": "* Disabling won't take effect until next game start.",
 			"LoadDeferred": "Load*",
-			"LoadDeferredHint": "* Load addon next game start.%s",
+			"LoadDeferredHint": "* Load addon next game start.",
 			"Load": "Load",
 			"Installed": "Installed",
 			"Library": "Library",
@@ -82,7 +82,13 @@
 			"LoadConfirm": "Load addon: ",
 			"NoConfigOptions": "This addon does not have any configuration options.",
 			"BadgeDuplicate": "Duplicate",
-			"DuplicateHint": "Another installed file has the same signature, so this one cannot be loaded. Remove one of the files."
+			"DuplicateHint": "Another installed file has the same signature, so this one cannot be loaded. Remove one of the files.",
+			"BadgeLoadError": "Load error",
+			"LoadErrorLibrary": "The file could not be loaded. It may be damaged or depend on files that are missing.",
+			"LoadErrorNoInterface": "This file is not a Nexus addon.",
+			"LoadErrorMissingRequirements": "This addon does not fulfill the minimum requirements to be loaded. Contact its author.",
+			"BadgeLocked": "Locked",
+			"BadgeRestartPending": "Restart pending"
 		},
 		"Library": {
 			"Categories": "Categories",

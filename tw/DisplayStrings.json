@@ -27,7 +27,7 @@
 			"DisabledGameUpdateHint": "手動重新啟用或者等待它們更新"
 		},
 		"Addons": {
-			"IncompatibleApi": "外掛請求載入了不相容的API版本: %d",
+			"IncompatibleApi": "外掛請求載入了不相容的API版本: {0}",
 			"Update": "更新",
 			"LockedUpdateRestart": "此外掛當前已鎖定，需要重啟遊戲才能使更新生效",
 			"EnableAutoUpdates": "開啟自動更新",
@@ -40,9 +40,9 @@
 			"Disable": "關閉",
 			"StateNotSaved": "外掛狀態將不會儲存。遊戲是透過初始引數啟用外掛的。",
 			"DisableDeferred": "關閉*",
-			"DisableDeferredHint": "* 禁用直到下次遊戲重啟才生效%s",
+			"DisableDeferredHint": "* 禁用直到下次遊戲重啟才生效",
 			"LoadDeferred": "載入*",
-			"LoadDeferredHint": "* 下次遊戲啟動時載入外掛%s",
+			"LoadDeferredHint": "* 下次遊戲啟動時載入外掛",
 			"Load": "載入",
 			"Installed": "已安裝",
 			"Library": "外掛庫",

@@ -27,7 +27,7 @@
 			"DisabledGameUpdateHint": "手动重新启用或者等待它们更新"
 		},
 		"Addons": {
-			"IncompatibleApi": "插件请求加载了不兼容的API版本: %d",
+			"IncompatibleApi": "插件请求加载了不兼容的API版本: {0}",
 			"Update": "更新",
 			"LockedUpdateRestart": "此插件当前已锁定，需要重启游戏才能使更新生效",
 			"EnableAutoUpdates": "开启自动更新",
@@ -40,9 +40,9 @@
 			"Disable": "关闭",
 			"StateNotSaved": "插件状态将不会保存。游戏是通过初始参数启用插件的。",
 			"DisableDeferred": "关闭*",
-			"DisableDeferredHint": "* 禁用直到下次游戏重启才生效%s",
+			"DisableDeferredHint": "* 禁用直到下次游戏重启才生效",
 			"LoadDeferred": "加载*",
-			"LoadDeferredHint": "* 下次游戏启动时加载插件%s",
+			"LoadDeferredHint": "* 下次游戏启动时加载插件",
 			"Load": "加载",
 			"Installed": "已安装",
 			"Library": "插件库",

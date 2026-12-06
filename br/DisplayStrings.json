@@ -27,7 +27,7 @@
 			"DisabledGameUpdateHint": "Reative manualmente ou espere que eles sejam atualizados."
 		},
 		"Addons": {
-			"IncompatibleApi": "Addon requeriu uma versão da API incompatível: %d",
+			"IncompatibleApi": "Addon requeriu uma versão da API incompatível: {0}",
 			"Update": "Atualizar",
 			"LockedUpdateRestart": "Este addon está atualmente travado e requer uma reinicialização para a atualização entrar em efeito.",
 			"EnableAutoUpdates": "Continuar Atualizações",
@@ -40,9 +40,9 @@
 			"Disable": "Desativar",
 			"StateNotSaved": "O estado do addon não será salvo. O jogo foi inicializado com addons pelos parâmetros de inicialização.",
 			"DisableDeferred": "Desativar*",
-			"DisableDeferredHint": "* Desativar não terá efeito até a próxima inicialização do jogo.%s",
+			"DisableDeferredHint": "* Desativar não terá efeito até a próxima inicialização do jogo.",
 			"LoadDeferred": "Carregar*",
-			"LoadDeferredHint": "* Carregar o addon na próxima inicialização do jogo.%s",
+			"LoadDeferredHint": "* Carregar o addon na próxima inicialização do jogo.",
 			"Load": "Carregar",
 			"Installed": "Instalado",
 			"Library": "Biblioteca",
