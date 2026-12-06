@@ -61,6 +61,7 @@
 			"AllowPreRelease": "Allow Pre-Release Updates",
 			"DisablePreRelease": "Disable Pre-Release Updates",
 			"AllUpToDate": "All addons are up-to-date!",
+			"UpdatedCount": "Addons updated:",
 			"NoMatches": "No items matching filter.",
 			"Configuring": "Configuring:",
 			"LoadToConfigure": "Load addon to configure binds and options.",
