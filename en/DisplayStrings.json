@@ -295,7 +295,9 @@
 			"PopOutHint": "Click to pop-out into separate window."
 		},
 		"About": {
-			"DiscordHint": "The discord server is the perfect place for feedback, discussions or getting help with Nexus. Or you can simply hang out!"
+			"DiscordHint": "The discord server is the perfect place for feedback, discussions or getting help with Nexus. Or you can simply hang out!",
+			"ThirdPartyNotices": "Third-party notices",
+			"StarOnGitHub": "Star Nexus on GitHub"
 		},
 		"Log": {
 			"ShownMessages": "Shown messages",
