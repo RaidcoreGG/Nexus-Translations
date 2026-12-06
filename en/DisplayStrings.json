@@ -58,6 +58,7 @@
 			"LoadAfterRestart": "will be loaded after restarting the game.",
 			"Updated": "was updated.",
 			"UpToDate": "is up-to-date.",
+			"UpdateCheckFailed": "Update check failed.",
 			"AllowPreRelease": "Allow Pre-Release Updates",
 			"DisablePreRelease": "Disable Pre-Release Updates",
 			"AllUpToDate": "All addons are up-to-date!",
